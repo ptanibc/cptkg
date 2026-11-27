@@ -1,0 +1,10 @@
+# Nixpacks fine-tuning for Coolify.
+# NOTE: app-type detection comes from the root package.json (Node provider).
+# This file only pins the start command and data dir.
+
+[start]
+cmd = "node backend/server.js"
+
+[variables]
+DATA_DIR = "/app/data"
+PORT = "8080"
