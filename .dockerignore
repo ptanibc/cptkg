@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+backend/node_modules
+backend/data
+backend/.env
+child-app
+*.md
+docker-compose.yml
+nixpacks.toml
